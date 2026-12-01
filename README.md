@@ -8,7 +8,7 @@ This page does not contain request samples.
 
 | ID | Severity | Advisory |
 |---|---|---|
-| F14 | Critical 9.8 | [stale session to command execution](x6000r/f14-stale-session-rce.md) |
+| F14 | Critical 9.8 | [stale session to command execution](x6000r/01-unauth-rce-chain.md) |
 
 Credit: Duc Doan  
 Vendor contact: fae@zioncom.net
