@@ -1,4 +1,4 @@
-# Report 02 — setWiFiRepeaterConfig Stack-based Buffer Overflow (A950RG)
+# Report 01 — setWiFiRepeaterConfig Stack-based Buffer Overflow (A950RG)
 
 | Field | Details |
 |---|---|
@@ -98,3 +98,4 @@ Stack-based Buffer Overflow in `wireless.so:setWiFiRepeaterConfig`.
 
 ## Credit
 
+- Please credit: doanmanhducz (Dokja Doan)

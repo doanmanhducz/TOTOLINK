@@ -1,4 +1,4 @@
-# Report 05 — setWiFiWdsAddConfig wdsList Stack-based Buffer Overflow (A950RG)
+# Report 04 — setWiFiWdsAddConfig wdsList Stack-based Buffer Overflow (A950RG)
 
 | Field | Details |
 |---|---|
@@ -112,3 +112,4 @@ The saved-return-address overwrite is confirmed. Target-uClibc command execution
 
 ## Credit
 
+- Please credit: doanmanhducz (Dokja Doan)

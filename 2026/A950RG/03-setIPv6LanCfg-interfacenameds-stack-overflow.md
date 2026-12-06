@@ -1,4 +1,4 @@
-# Report 04 — setIPv6LanCfg Stack-based Buffer Overflow (A950RG)
+# Report 03 — setIPv6LanCfg Stack-based Buffer Overflow (A950RG)
 
 | Field | Details |
 |---|---|
@@ -100,3 +100,4 @@ Stack-based Buffer Overflow in `ipv6.so:setIPv6LanCfg -> set_DhcpSParam`.
 
 ## Credit
 
+- Please credit: doanmanhducz (Dokja Doan)

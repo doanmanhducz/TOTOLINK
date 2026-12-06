@@ -1,4 +1,4 @@
-# Report 03 — setPortForwardRules Stack-based Buffer Overflow (A950RG)
+# Report 02 — setPortForwardRules Stack-based Buffer Overflow (A950RG)
 
 | Field | Details |
 |---|---|
@@ -85,3 +85,4 @@ Saved-return-address control is confirmed only at handler level. No HTTP-positiv
 
 ## Credit
 
+- Please credit: doanmanhducz (Dokja Doan)
