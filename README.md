@@ -11,8 +11,6 @@ This page does not contain request samples.
 | F01 | Critical 9.8 | [Unauthenticated Remote Command Execution via Stale-Session Takeover + Static-DHCP Injection](2026/X6000R/01-unauth-rce-chain.md) | [CVE-2026-138670](https://doanmanhducz.github.io/LOCKIN/writeups/cve-2026-138670-totolink-x6000r-unauth-rce/) |
 | F02 | Medium 6.5 | [Unauthenticated CRPC Remote-Management Enablement via getCrpcConfig](2026/X6000R/02-getCrpcConfig-unauthenticated-crpc-enable.md) | Pending |
 | F03 | Medium 6.5 | [Unauthenticated VPN Username Stack Buffer Overflow in vpn_server (setVpnAccountCfg)](2026/X6000R/03-setVpnAccountCfg-vpn_server-username-overflow.md) | Pending |
-| F04 | Medium 5.3 | [Unauthenticated Stack Buffer Overflow in getInitCfg via Stored Language Setting](2026/X6000R/04-setLanguageCfg-getInitCfg-stack-overflow.md) | Pending |
-| F05 | Medium 5.3 | [Unauthenticated Stack Buffer Overflow in delVpnAccountCfg](2026/X6000R/05-delVpnAccountCfg-stack-overflow.md) | Pending |
 
 Vendor-confirmed fix: F01.
 
